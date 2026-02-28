@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Portofolio Alfazri Aryangara UNPRI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg-main: linear-gradient(135deg, #020617, #0f172a, #020617);
+  --accent: #38bdf8;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 8%;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+nav a {
+  margin-left: 28px;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  transition: 0.3s;
+  text-transform: capitalize; 
+}
+
+nav a:hover {
+  color: var(--text-main);
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 80px 8%;
+}
+
+.hero-text {
+  max-width: 560px;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+.hero-text p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+/* IMAGE */
+.hero-image {
+  background: white;
+  padding: 10px;
+  border-radius: 28px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+.hero-image img {
+  width: 260px;
+  display: block;
+  border-radius: 20px;
+}
+
+/* PDF SECTION */
+.pdf-section {
+  padding: 60px 8%;
+}
+
+.pdf-section h2 {
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.pdf-preview {
+  width: 100%;
+  height: 600px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* FOOTER RATA KIRI */
+footer {
+  width: 100%;
+  padding: 30px 8%;
+  background: transparent;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  margin-top: 50px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: flex-start; /* Memaksa ke kiri */
+  align-items: center;
+  gap: 15px;
+  color: var(--text-muted);
+  font-size: 13px;
+  letter-spacing: 0.3px;
+}
+
+.divider {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+  nav a {
+    margin: 0 10px;
+  }
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  .divider {
+    display: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Portofolio Alfazri Aryangara</div>
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="about.html">Tentang Saya</a>
+    <a href="experience.html">Pengalaman</a>
+    <a href="contact.html">Certificate</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>
+      Selamat Datang Di Website Portofolio<br>
+      Menuju Google Student Ambassador 2026
+    </h1>
+
+    <p>
+      Halo! Saya Alfazri Aryangara, seorang mahasiswa Teknik Industri dari Universitas Prima Indonesia yang sedang dalam perjalanan menuju Google Student Ambassador 2026. Dengan dasar pendidikan vokasi (SMK) di bidang Teknik Komputer dan Jaringan, saya mengintegrasikan keahlian teknologi dengan industri. Di sini, saya membagikan perjalanan saya menyeimbangkan dunia akademik, pekerjaan profesional, dan ambisi teknologi saya.
+    </p>
+
+    <p>
+      Visi saya adalah membawa revolusi AI ke kampus UNPRI, menjembatani ilmu Teknik Industri dengan kecanggihan teknologi Google untuk menciptakan masa depan yang lebih efisien.
+    </p>
+  </div>
+
+  <div class="hero-image">
+    <img src="gambar.jpeg" alt="Alfazri Aryangara">
+  </div>
+</section>
+
+<section class="pdf-section">
+  <h2>Preview Curriculum Vitae</h2>
+  <div class="pdf-preview">
+    <iframe src="CV ATS ALFAZRI ARYANGARA - MEDAN, UNIVERSITAS PRIMA INDONESIA.pdf" width="100%" height="100%"></iframe>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <span>Universitas Prima Indonesia - Medan, Sumatra Utara</span>
+    <span class="divider">|</span>
+    <span>Fakultas Sains dan Teknologi</span>
+    <span class="divider">|</span>
+    <span>Program Studi Teknik Industri</span>
+  </div>
+</footer>
+
+</body>
+</html>

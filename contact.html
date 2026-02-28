@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikat - Alfazri Aryangara</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+    :root {
+        --bg-main: #020617;
+        --accent: #38bdf8;
+        --text-main: #f8fafc;
+        --text-muted: #94a3b8;
+    }
+
+    body {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        background: var(--bg-main);
+        color: var(--text-main);
+        line-height: 1.6;
+    }
+
+    /* ================= NAVBAR ================= */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+        background: rgba(15, 23, 42, 0.9);
+        backdrop-filter: blur(12px);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .brand-name {
+        font-weight: 600;
+        font-size: 18px;
+        color: #ffffff;
+        text-decoration: none;
+    }
+
+    nav a {
+        margin-left: 25px;
+        text-decoration: none;
+        color: var(--text-muted);
+        font-size: 14px;
+        font-weight: 500;
+        transition: 0.3s ease;
+    }
+
+    nav a:hover {
+        color: #ffffff;
+    }
+
+    /* ================= LAYOUT SERTIFIKAT PER ITEM ================= */
+    .certificate-section {
+        padding: 40px 8%;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .main-title-page {
+        padding: 60px 8% 20px 8%;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .main-title-page h1 {
+        font-size: 32px;
+        border-left: 4px solid var(--accent);
+        padding-left: 15px;
+    }
+
+    /* KOTAK SERTIFIKAT */
+    .cert-card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(56, 189, 248, 0.3);
+        border-radius: 16px;
+        padding: 30px;
+        margin-bottom: 30px;
+        align-items: center;
+        transition: 0.3s;
+    }
+
+    .cert-card:hover {
+        border-color: var(--accent);
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .cert-text {
+        text-align: left;
+    }
+
+    .cert-text h2 {
+        color: var(--accent);
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .cert-text p {
+        font-size: 14px;
+        color: var(--text-muted);
+        margin-bottom: 10px;
+    }
+
+    /* FIX GAMBAR: Mengikuti ukuran asli (Portrait/Landscape) tanpa Zoom */
+    .cert-img-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .cert-img-container img {
+        width: auto;            
+        max-width: 100%;       
+        height: auto;           
+        max-height: 450px;      
+        object-fit: contain;    /* Mencegah zoom paksa */
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        cursor: pointer;
+    }
+
+    .cert-img-container img:hover {
+        transform: scale(1.05) rotate(1deg) translateY(-5px);
+        box-shadow: 0 10px 20px rgba(56, 189, 248, 0.2);
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+        width: 100%;
+        padding: 30px 8%;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        background: #020617;
+        box-sizing: border-box;
+        margin-top: 50px;
+    }
+
+    .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 15px;
+        color: var(--text-muted);
+        font-size: 14px;
+    }
+
+    .divider {
+        color: var(--accent);
+        font-weight: bold;
+    }
+
+    /* Responsive untuk HP */
+    @media (max-width: 900px) {
+        .cert-card {
+            grid-template-columns: 1fr;
+        }
+        .cert-img-container {
+            order: -1;
+        }
+        .cert-img-container img {
+            max-height: 350px;
+        }
+        .footer-content {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 5px;
+        }
+        .divider { display: none; }
+    }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="brand-name">Portofolio Alfazri Aryangara</a>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang Saya</a>
+        <a href="experience.html">Pengalaman</a>
+        <a href="contact.html">Certificate</a>
+    </nav>
+</header>
+
+<div class="main-title-page">
+    <h1>Koleksi Sertifikat</h1>
+</div>
+
+<section class="certificate-section">
+
+    <div class="cert-card">
+        <div class="cert-text">
+            <h2>Keahlian LSP TKJ</h2>
+            <p>Tersertifikasi dalam perancangan topologi jaringan (network topology design) serta penentuan spesifikasi perangkat jaringan (network device specification). Memiliki pemahaman teknis dalam membangun sistem jaringan yang efisien, stabil, dan sesuai standar industri.</p>
+        </div>
+        <div class="cert-img-container">
+            <img src="sertifikat lsp.jpeg" alt="Sertifikat 1">
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <div class="cert-text">
+            <h2>Certificate piagam penghargaan medali emas National Student science Competition</h2>
+            <p>Peraih medali emas pada kompetisi sains tingkat nasional yang terdaftar di Kementerian Hukum dan HAM (No. AHU-0006476.AH.01.07.Tahun 2021). Kompetisi ini diikuti peserta dari seluruh Indonesia secara daring, menguji kemampuan analisis, logika, dan pemecahan masalah secara kompetitif.</p>
+        </div>
+        <div class="cert-img-container">
+            <img src="sertifikat mm.jpeg" alt="Sertifikat 2">
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <div class="cert-text">
+            <h2>Certificate Praktek Kerja Lapangan Dinas Kependudukan Dan Pencatatan Sipil Medan</h2>
+            <p>Menyelesaikan program praktik kerja lapangan dengan fokus pada kerja tim, pelayanan publik, dan adaptasi dalam lingkungan instansi pemerintahan. Menunjukkan sikap profesional, disiplin, serta kemampuan berkolaborasi dalam sistem administrasi resmi.</p>
+        </div>
+        <div class="cert-img-container">
+            <img src="sertifikat capil.jpeg" alt="Sertifikat 3">
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <div class="cert-text">
+            <h2>Certificate Peserta Aktif Kompetisi Sains Akademik Nasional </h2>
+            <p>Berpartisipasi dalam ajang olimpiade sains tingkat nasional bidang informatika jenjang SMA/SMK, yang menguji kemampuan berpikir komputasional, algoritma, dan pemecahan masalah berbasis teknologi.</p>
+        </div>
+        <div class="cert-img-container">
+            <img src="sertfikat ksan.jpeg" alt="Sertifikat 4">
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <div class="cert-text">
+            <h2>Certificate of Appreciation UNPRI Joint International Conference 2025</h2>
+            <p>Terpilih sebagai peserta dalam forum ilmiah internasional yang mempertemukan akademisi dan praktisi global. Mengikuti diskusi strategis terkait inovasi, riset, dan perkembangan teknologi lintas disiplin.</p>
+        </div>
+        <div class="cert-img-container">
+            <img src="sertifikat unpri.png" alt="Sertifikat 5">
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <div class="cert-text">
+            <h2>Certificate of Appreciation Axioo Class Program</h2>
+            <p>Berhasil menyelesaikan program pengembangan diri hasil kolaborasi Axioo Class Program dan United Tractors (Astra Group), dengan fokus pada kesiapan karier, pengembangan karakter profesional, serta wawasan industri.</p>
+        </div>
+        <div class="cert-img-container">
+            <img src="sertifikat axio.png" alt="Sertifikat 6">
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <div class="cert-text">
+            <h2>Certificate StudentPreneur Bootcamp 5.0</h2>
+            <p>Menyelesaikan program pelatihan kewirausahaan berbasis passion yang mencakup 12 modul intensif (24 Unit Credits), meliputi perencanaan bisnis, manajemen organisasi, digital marketing, strategi keuangan, hingga penyusunan proposal usaha. Program ini memperkuat pola pikir entrepreneur, kemampuan analisis bisnis, serta kesiapan membangun usaha berkelanjutan di era digital.</p>
+        </div>
+        <div class="cert-img-container">
+            <img src="sertifikat student.jpeg" alt="Sertifikat 7">
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <span>Universitas Prima Indonesia - Medan, Sumatra Utara</span>
+        <span class="divider">|</span>
+        <span>Fakultas Sains dan Teknologi</span>
+        <span class="divider">|</span>
+        <span>Program Studi Teknik Industri</span>
+    </div>
+</footer>
+
+</body>
+</html>
